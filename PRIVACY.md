@@ -84,10 +84,16 @@ analytics.
 
 ## 6. Advertising
 
-Ads are **off by default**. If advertising is enabled, ads appear only on secondary, information
-and tool pages — **never** on the main search action, form fields, record content or OTP entry. Ad
-providers may use their own identifiers subject to their own policies. Ads never imitate government
-buttons, seals or notices.
+This app is free and is supported by ads shown through **Google AdMob**. To show and measure ads,
+Google's AdMob SDK may use your device's **advertising ID** and limited, non‑identifying usage and
+diagnostic signals, under **Google's advertising policies**
+(https://policies.google.com/technologies/ads). Ads appear only on the content and tool pages
+(News, Tools, Help, My Lands), as an occasional full‑screen ad between actions, and when you return
+to the app — **never** on the land search, the record form, the OTP step or the record content, and
+never imitating government buttons, seals or notices. Where the law requires it (for example in GDPR
+regions), the app shows a consent prompt before serving personalised ads; you can reset or limit ad
+personalisation from your device's Google settings. We do not run our own advertising or tracking
+servers, and we never link ads to your land searches or records.
 
 ## 7. Third‑party services and links
 
