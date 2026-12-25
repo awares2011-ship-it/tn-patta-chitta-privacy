@@ -1,145 +1,106 @@
 # Privacy Policy — TN Land Records – Patta Chitta
 
-**Effective date:** 7 December 2026
-**App:** TN Land Records – Patta Chitta — Tamil Nadu land‑records information utility (web / PWA / Android)
+**Effective date:** 25 December 2026
+**App:** TN Land Records – Patta Chitta (Android app `in.tnlandrecords.pattachitta`, and its web version)
+**Contact:** supportbreakouttrade@gmail.com
 
-TN Land Records – Patta Chitta ("the app", "we", "us") is an **independent, privacy‑first utility**
-that helps people in Tamil Nadu find and understand land‑record services — Patta, Chitta,
-A‑Register (Adangal), FMB sketch and Encumbrance Certificate (EC) — along with land calculators,
-a survey‑number helper and farmer news.
+TN Land Records – Patta Chitta ("the app", "we", "us") is an **independent helper app**. It opens the
+official Government of Tamil Nadu land-record websites so you can see your Patta, Chitta, A-Register,
+FMB sketch, Encumbrance Certificate (EC) and guideline value, and it adds simple land tools and farmer news.
 
-> **The app is not affiliated with, authorised by, or endorsed by the Government of Tamil Nadu or
-> any of its departments.** Land‑record information is obtained from publicly available government
-> services where permitted.
+> **The app is not a government app.** It is not affiliated with, authorised by or endorsed by the
+> Government of Tamil Nadu or any of its departments.
 
-This policy explains what information the app does and does not handle. In short: **you do not
-need an account, and we do not collect or store your personal land‑record details on our servers.**
+**In short:** there is no account, we have no database of users, and we do not collect your land
+details, your mobile number or the records you view. The only data collected by a third party is what
+Google AdMob uses to show ads (section 6).
 
 ---
 
-## 1. Information we do NOT collect
+## 1. Official websites open inside the app
 
-- We do **not** require you to create an account or sign in.
-- We do **not** ask for your name, address or any government ID.
-- We do **not** store land‑owner names, survey / sub‑division / patta numbers, or your search
-  terms on our servers.
-- We do **not** sell or rent any information to anyone.
+When you tap a service, the app opens the **official government website inside the app**:
 
-## 2. Information processed to provide the service
+| Service | Official website |
+|---|---|
+| Patta, Chitta, A-Register, FMB, TSLR, town survey map, Verify Patta, application status | eservices.tn.gov.in |
+| Encumbrance Certificate, guideline value | tnreginet.gov.in |
+| Online patta transfer | tamilnilam.tn.gov.in |
+| Village maps | tnlandsurvey.tn.gov.in |
 
-To show you a land record, the app acts as a transparent relay to the **official Tamil Nadu
-Government land‑records service (TN e‑Services / Tamil Nilam)**:
+- To take you straight to the right form, the app taps the website's **own link** for that form on its
+  home page and sets the page language to match the app. It does not change the form.
+- Everything you type there — district, survey number, **mobile number, OTP and captcha** — goes
+  **directly from your phone to that government website**. The app does **not** read, fill in, store
+  or send these to us or anyone else. The app never solves a captcha or skips an OTP.
+- The government website's own terms and privacy practices apply to what you do on it.
+- When you close the government page, the app deletes that website's session cookies on your phone.
 
-- You choose a district, taluk, village and a survey number (and sub‑division). These selections
-  are sent **through our server to the official government service** solely to fetch the record
-  you asked for. For the survey‑number helper, only the location and survey number are used to
-  list the available sub‑divisions; this is public dropdown information and carries no personal
-  data.
-- The official service protects records with a **one‑time password (OTP) sent to your mobile
-  number**. When you request a record, **you** enter your own mobile number and the OTP the
-  government service texts to you. Your mobile number and OTP are **forwarded only to the official
-  government service** to complete your request — they are **never stored in a database, never
-  logged, and never used for marketing**. The app does not bypass, solve or circumvent this
-  verification.
-- The retrieved record (a document or image) is passed to your screen and is **not stored** by
-  us. The short‑lived session used to complete the request is kept only in server memory and is
-  **automatically discarded after a short period (about 15 minutes) or when it is no longer
-  needed**. It is never written to a database or shared.
+## 2. Records you download
 
-We also provide **farmer news** headlines. These are fetched by our server from **Google News**
-(a public RSS feed) for Tamil Nadu agriculture topics, in English and Tamil. No personal or device
-information is sent to obtain the news.
+When a record is shown, you can tap **Download PDF** or **Download PNG**. The file is created **on your
+phone** and saved in your **Downloads** folder. It is not uploaded anywhere. You decide whether to share it.
 
-## 3. Information stored only on your device
+## 3. Information stored only on your phone
 
-The following are stored **locally on your device** (browser storage / app storage) and are
-**never sent to us**:
+These are kept in the app's storage **on your device** and are never sent to us:
 
-- Your **language** (English / தமிழ்) and **theme (light/dark)** preferences.
-- Your **saved lands ("My Lands")** and **recent searches** — the land locations you chose
-  (district / taluk / village / survey). These stay on your device so you can reopen them quickly.
-- Your **mobile number**, if you let the app remember it, so you do not have to retype it for the
-  next record request. It stays on your device and is only sent to the official service at the
-  moment you ask for a record.
-- Calculator inputs (area, rate, unit, share values) for the land tools.
-- **News** you have seen and your **notification** preference.
+- Your **language** (English / தமிழ்).
+- **My Lands** — land details you choose to save (name, place, survey / patta number, owner name, extent,
+  notes) — and the list of **recently opened** services.
+- Values you type in the **tools** (area converter, stamp-duty estimator, partition calculator).
+- A copy of the latest **news headlines**, so the News page opens quickly.
 
-You can clear saved lands and recent searches from within the app, and **uninstalling the app or
-clearing site data removes all of it**.
+You can delete them in **Settings → Your data**, or by clearing the app's storage or uninstalling the app.
+A **backup** file is created only when you tap Export, and is saved where you choose.
 
-## 4. Notifications
+## 4. Farmer news
 
-If you turn on **farmer‑news alerts**, the app asks your device for notification permission and may
-show news headlines as notifications (including when the app is in the background). This is
-**optional and off by default**, you can turn it off at any time, and declining it does not affect
-the rest of the app. Notifications are generated on your device from the public news feed; we do
-not operate a push server that targets you.
+The News page shows Tamil Nadu farming headlines from **Google News** (public RSS feed). In the Android
+app your phone fetches them directly from Google News; in the web version our web server fetches the
+public feed. No personal information is sent. A story you tap opens on the publisher's website, which
+has its own policies.
 
-## 5. Analytics
+## 5. Web version only
 
-Analytics are **disabled by default**. If a privacy‑safe, self‑hosted analytics option is enabled
-by the operator, only **non‑identifying events** (such as "search started" or "calculator opened")
-may be recorded. Land‑owner names, mobile numbers and search values are **never** sent to
-analytics.
+The web version (not the Android app) runs on our web server. When you type a survey number there, the
+selected village and survey number are passed through our server to the official e-Services website to
+list its sub-divisions. They are not stored. Normal web-server logs (such as IP address and time of
+request) may be kept for a short time for security.
 
-## 6. Advertising
+## 6. Advertising (Google AdMob)
 
-This app is free and is supported by ads shown through **Google AdMob**. To show and measure ads,
-Google's AdMob SDK may use your device's **advertising ID** and limited, non‑identifying usage and
-diagnostic signals, under **Google's advertising policies**
-(https://policies.google.com/technologies/ads). Ads appear only on the content and tool pages
-(News, Tools, Help, My Lands), as an occasional full‑screen ad between actions, and when you return
-to the app — **never** on the land search, the record form, the OTP step or the record content, and
-never imitating government buttons, seals or notices. Where the law requires it (for example in GDPR
-regions), the app shows a consent prompt before serving personalised ads; you can reset or limit ad
-personalisation from your device's Google settings. We do not run our own advertising or tracking
-servers, and we never link ads to your land searches or records.
+The Android app is free and shows ads through **Google AdMob**. To show and measure ads, the AdMob SDK
+may collect your device's **advertising ID**, IP address, app-interaction and diagnostic data. This is
+processed by Google under its policies:
+<https://policies.google.com/technologies/ads> and <https://policies.google.com/privacy>.
 
-## 7. Third‑party services and links
+- Ads appear on the News, Tools, Help and My Lands tabs, occasionally between screens and when you
+  return to the app. **They are never shown on the government pages or on a record.**
+- Where the law requires it (for example in the EEA and UK), the app asks for your consent first. You can
+  change it in **Settings → Ad privacy**. You can reset or delete your advertising ID in your Android
+  settings (Settings → Privacy → Ads).
 
-- **Official Tamil Nadu Government land‑records service (TN e‑Services / Tamil Nilam)** — used to
-  retrieve records and complete OTP verification as described above, and where you complete any
-  action that requires leaving the app. When you continue to that service, **its own terms and
-  privacy practices apply**.
-- **Google News** — used to fetch public farmer‑news headlines. Opening a story takes you to the
-  original publisher's website, which has its own policies.
+## 7. Permissions
 
-We are not responsible for the content or privacy practices of third‑party sites you open from the
-app.
+- **Internet** — to open the official websites, news and ads.
+- **Advertising ID** (`AD_ID`) — used only by Google AdMob, as above.
 
-## 8. How information is protected
+The app does not ask for location, contacts, camera, microphone or SMS permission.
 
-- All network requests use secure transport (HTTPS).
-- Any provider or source configuration is kept **server‑side only** and is never exposed to the
-  browser.
-- The app applies basic abuse protection (rate limiting) and returns sanitised error messages (no
-  stack traces or internal details).
+## 8. Security
+
+All connections use HTTPS. The in-app browser refuses pages with an invalid security certificate.
 
 ## 9. Children
 
-The app is a general‑purpose utility and is **not directed at children**. We do not knowingly
-collect personal information from children.
+The app is meant for landowners and farmers and is not directed at children under 13. We do not
+knowingly collect personal information from children.
 
-## 10. Your choices
+## 10. Changes
 
-- Use the app without an account.
-- Clear saved lands, recent searches and your remembered mobile number from within the app.
-- Change language and theme at any time.
-- Turn farmer‑news notifications on or off.
+If this policy changes, the new version will be posted here with a new effective date.
 
-## 11. Changes to this policy
+## 11. Contact
 
-We may update this policy from time to time. Material changes will be reflected here with a new
-effective date. Continued use after an update means you accept the revised policy.
-
-## 12. Contact
-
-For any question about this policy or your data, contact:
-
-**Email:** supportbreakouttrade@gmail.com
-
----
-
-*TN Land Records – Patta Chitta is an independent utility and is not affiliated with the Government
-of Tamil Nadu. Always verify land records through the official government service before relying on
-them for any legal, financial or property decision.*
+Questions about this policy or your data: **supportbreakouttrade@gmail.com**

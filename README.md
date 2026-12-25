@@ -1,18 +1,13 @@
-# TN Land Records – Patta Chitta — Legal & Policies
+# TN Land Records – Patta Chitta — Policies
 
-Public policy documents for **TN Land Records – Patta Chitta**, an independent Tamil Nadu
-land‑records information utility (web / PWA / Android).
+Public policy documents for **TN Land Records – Patta Chitta**, an independent Tamil Nadu land-records
+helper app (Android and web).
 
-> **Independent utility — not affiliated with, authorised by, or endorsed by the Government of
-> Tamil Nadu.** Always verify land records through the official government service before relying
-> on them.
+> **Not a government app** — not affiliated with, authorised by or endorsed by the Government of Tamil Nadu.
 
-## Documents
+- [Privacy Policy](PRIVACY.md)
+- [Terms & Conditions](TERMS.md)
+- [Source of Information](SOURCE-OF-INFORMATION.md)
+- [Disclaimer](DISCLAIMER.md)
 
-- 📄 **[Privacy Policy](PRIVACY.md)** — what data is and isn't handled, and how.
-- ⚖️ **[Disclaimer](DISCLAIMER.md)** — independence, informational‑use‑only, no security bypass.
-- 🔎 **[Source of Information](SOURCE-OF-INFORMATION.md)** — where the data comes from.
-
-## Contact
-
-**Email:** supportbreakouttrade@gmail.com
+**Contact:** supportbreakouttrade@gmail.com
