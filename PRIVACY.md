@@ -80,8 +80,9 @@ may collect your device's **advertising ID**, IP address, app-interaction and di
 processed by Google under its policies:
 <https://policies.google.com/technologies/ads> and <https://policies.google.com/privacy>.
 
-- Ads appear on the News, Tools, Help and My Lands tabs, occasionally between screens and when you
-  return to the app. **They are never shown on the government pages or on a record.**
+- A banner ad appears at the bottom of the Home, News, Tools, Help and My Lands tabs. A full-screen ad
+  may appear when you open or return to the app, or after you close a page opened in the app (at most one
+  every few minutes). **Ads are never shown on the government pages or on a record.**
 - Where the law requires it (for example in the EEA and UK), the app asks for your consent first. You can
   change it in **Settings → Ad privacy**. You can reset or delete your advertising ID in your Android
   settings (Settings → Privacy → Ads).
