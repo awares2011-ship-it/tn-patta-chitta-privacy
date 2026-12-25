@@ -61,6 +61,11 @@ app your phone fetches them directly from Google News; in the web version our we
 public feed. No personal information is sent. A story you tap opens on the publisher's website, which
 has its own policies.
 
+**News notifications (Android):** if you allow notifications, the app checks the same public Google
+News feed about once an hour in the background and shows a new headline as a notification, which can
+appear on your lock screen. Tapping it opens the story inside the app. Turn this off on the News page or
+in your phone's notification settings. Only the request for the public feed leaves your phone.
+
 ## 5. Web version only
 
 The web version (not the Android app) runs on our web server. When you type a survey number there, the
@@ -84,6 +89,7 @@ processed by Google under its policies:
 ## 7. Permissions
 
 - **Internet** — to open the official websites, news and ads.
+- **Notifications** (`POST_NOTIFICATIONS`, Android 13+) — only for farmer-news alerts, and only if you allow it.
 - **Advertising ID** (`AD_ID`) — used only by Google AdMob, as above.
 
 The app does not ask for location, contacts, camera, microphone or SMS permission.
